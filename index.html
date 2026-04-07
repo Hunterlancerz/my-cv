@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maddineni Harshith Ram CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-brown: #000000;
+            --accent-red: #941f1f;
+            --bg-pink: #ce7f7f;
+            --white: #ffffff;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--white);
+            margin: 0;
+            color: #000;
+        }
+
+        /* NAVIGATION BAR */
+        .navbar {
+            background: var(--primary-brown);
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+
+        .navbar ul li { margin: 0 20px; }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .navbar ul li a:hover { color: #ffdede; }
+
+        /* MAIN CV CARD */
+        .cv {
+            max-width: 850px;
+            margin: 40px auto;
+            background: var(--bg-pink);
+            padding: 35px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            border-radius: 10px;
+        }
+
+        /* HEADER */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .title {
+            font-size: 34px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .label { font-weight: 600; color: var(--accent-red); font-size: 14px; }
+        .value { font-size: 14px; }
+
+        .profile-pic {
+            width: 140px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* SECTION STYLING */
+        .section { margin-top: 30px; }
+
+        .section-title {
+            background: var(--primary-brown);
+            color: white;
+            padding: 8px 12px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            border-radius: 4px;
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 160px 1fr;
+            padding: 15px 0;
+            border-bottom: 1px solid var(--accent-red);
+        }
+
+        .date { font-size: 14px; font-weight: 500; }
+        .content { font-size: 14px; }
+        .content b { font-size: 15px; }
+
+        /* ACHIEVEMENTS */
+        .cert-img {
+            width: 100%;
+            max-width: 450px;
+            margin-top: 15px;
+            border: 2px solid var(--primary-brown);
+            border-radius: 5px;
+            display: block;
+        }
+
+        /* SKILLS */
+        .skills {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--accent-red);
+        }
+
+        .signature { margin-top: 40px; }
+
+        @media (max-width: 600px) {
+            .row, .skills { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#skills">Skills</a></li>
+    </ul>
+</nav>
+
+<div class="cv">
+    <div class="header" id="home">
+        <div>
+            <div class="title">Curriculum vitae</div>
+            <div class="info">
+                <div><div class="label">Name</div><div class="value">Maddineni Harshith Ram</div></div>
+                <div><div class="label">Birthday</div><div class="value">07/07/2008</div></div>
+                <div><div class="label">Address</div><div class="value">Vishakapatnam, India</div></div>
+                <div><div class="label">Phone</div><div class="value">+91 81067 24379</div></div>
+                <div><div class="label">Email</div><div class="value">mharshithram2008@gmail.com</div></div>
+            </div>
+        </div>
+        <img src="AI.jpg" alt="Maddineni Harshith Ram Profile" class="profile-pic">
+    </div>
+
+    <section class="section" id="career">
+        <div class="section-title">Career</div>
+        <div class="row">
+            <div class="date">2025 - Present</div>
+            <div class="content">
+                <b>Future Career Aspirations</b><br>
+                • To become a skilled Cybersecurity professional<br>
+                • To build secure and innovative web applications<br>
+                • To work in the technology industry and solve real-world problems<br>
+                • To continuously learn new technologies and improve my skills<br>
+                • To contribute to the development of safe and advanced digital systems
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="education">
+        <div class="section-title">Education</div>
+        <div class="row">
+            <div class="date">2025 - Present</div>
+            <div class="content"><b>Gandhi Institute Of Technology and Management(GITAM)</b><br>B.Tech Computer Science Engineering</div>
+        </div>
+        <div class="row">
+            <div class="date">2022 - 2024</div>
+            <div class="content"><b>Sri Chaitanya Junior College</b></div>
+        </div>
+        <div class="row">
+            <div class="date">School</div>
+            <div class="content"><b>Quantum Leap School</b></div>
+        </div>
+    </section>
+
+    <section class="section" id="achievements">
+        <div class="section-title">Achievements</div>
+        <div class="row">
+            <div class="date">May 1, 2026</div>
+            <div class="content">
+                <b>Lead – Sponsorship Domain, Shore Fest 26  
+GITAM University, Visakhapatnam | 2026</b><br>
+                Spearheaded sponsorship strategy for one of the largest campus festivals, securing partnerships and funding to support 20+ cultural and technical events.<br>
+Negotiated with corporate and local brands, achieving a record sponsorship inflow that boosted festival scale and visibility.<br>
+Directed a team of volunteers, streamlining outreach and proposal processes to maximize sponsor engagement.<br>
+Strengthened brand-festival alignment by designing tailored sponsor packages, enhancing long-term collaboration opportunities.
+            </div>
+        </div>
+        <div class="row">
+            <div class="date">Projects</div>
+            <div class="content"><b>Real time particle control system</b><br>Build and tested a real-time particle control system as an web application.</div>
+        </div>
+        <div class="row">
+            <div class="date">Projects</div>
+            <div class="content"><b>Gesture Controlled Particle System</b><br>Build and tested a real-time gesture-controlled particle system as a web application.</div>
+        </div>
+        <div class="row">
+            <div class="date">Language</div>
+            <div class="content"><b>English Course</b><br>Certified English proficiency.</div>
+        </div>
+    </section>
+
+    <section class="section" id="skills">
+        <div class="section-title">Skills & Interests</div>
+        <div class="skills"><div>Programming</div><div>HTML(Intermediate) ,Java(Beginner), C, Python</div></div>
+        <div class="skills"><div>Computer Skills</div><div>Basic Web Development, Three.js</div></div>
+        <div class="skills"><div>Interests</div><div>Cybersecurity, Web Design, Content Creation, Pitching, Sponsorships</div></div>
+    </section>
+    <section class="section" id="connect">
+    <div class="section-title">Connect</div>
+    <div class="row">
+        <div class="date">Profiles</div>
+        <div class="content">
+            <a href="https://www.linkedin.com/in/harshith-ram-maddineni-994b58382/" target="_blank">LinkedIn</a> | 
+            <a href="https://github.com/Hunterlancerz" target="_blank">GitHub</a> 
+        </div>
+    </div>
+</section>
+
+
+    <div class="signature">
+        Vishakapatnam, 2026<br><br>
+        <b>Maddineni Harshith Ram</b>
+    </div>
+</div>
+
+</body>
+</html>
